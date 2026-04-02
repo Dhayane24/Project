@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<head>
+    <title>Grid webpage</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin:10;
+            padding:10;
+        }
+        .container{
+            display:grid;
+            background-color:rgb(243, 149, 159);
+            grid-template-areas:"header header"
+            "nav nav"
+            "image image"
+            "content content"
+            "sidebar sidebar"
+            "footer footer";
+            gap: 12px;
+        }
+        .header{
+            grid-area: header;
+            text-align: center;
+            background-color:rgba(118, 27, 36, 0.908);
+            color:white;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .nav{
+            grid-area: nav;
+            background-color:rgba(118, 27, 36, 0.908);
+            text-align: center;
+            color:white;
+            padding:10px;
+            border-radius: 8px;
+        }
+        .image{
+            grid-area: image;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .content{
+            grid-area: content;
+            background-color:rgba(118, 27, 36, 0.908);
+            color: white;
+            padding:10px;
+            border-radius: 8px;
+        }
+        .sidebar{
+            grid-area: sidebar;
+            background-color: rgba(118, 27, 36, 0.908);;
+            padding:15px;
+            color: white;
+            border-radius: 8px;
+        }
+        .footer{
+            grid-area: footer;
+            background-color:rgba(118, 27, 36, 0.908);;
+            color:white;
+            text-align: center;
+            padding:10px;
+            border-radius: 8px;
+        }
+        .container{
+            grid-template-areas: "header"
+            "nav"
+            "image"
+            "content","sidebar"
+            "footer";
+            grid-template-columns: 1fr;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">My colourful website</div>
+        <nav class="nav">Home | About | Gallery | Contact</nav>
+        <div class="image">
+            <img src="C:\Users\DHAYANE C\Pictures\lock1.png" alt="sample image" width=100% height=auto>
+        </div>
+        <div class="content">
+            <h3>Welcome!</h3>
+            <p>This webpage uses <b>CSS grid </b>to create a responsive layout. Resize the screen to see the magic!</p>
+        </div>
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Extra links or info can go here.</p>
+        </div>
+        <div class="footer">© 2026 website</div>
+    </div>
+</body>
+</html>
